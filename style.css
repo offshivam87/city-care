@@ -322,7 +322,6 @@ ul {
     position: relative;
     border-radius: var(--border-radius-lg);
     box-shadow: var(--shadow-lg);
-    overflow: hidden;
 }
 
 .image-wrapper img {
@@ -330,6 +329,7 @@ ul {
     height: 600px;
     object-fit: cover;
     display: block;
+    border-radius: var(--border-radius-lg);
 }
 
 .floating-card {
@@ -344,6 +344,7 @@ ul {
     align-items: center;
     gap: 15px;
     animation: float 3s ease-in-out infinite;
+    z-index: 2;
 }
 
 .floating-card .icon-box {
